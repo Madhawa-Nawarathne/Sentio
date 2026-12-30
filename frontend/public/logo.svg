@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 324" width="460" height="324" role="img" aria-label="SENTIO Logo">
+  <path
+    d="M68 0 H392 V66 H174 A59 59 0 0 0 174 184 H286 A15 15 0 0 1 286 214 H0 V184 H68 Z"
+    fill="#5bc3c0"
+  />
+  <path
+    d="M392 324 H68 V258 H286 A59 59 0 0 0 286 140 H174 A15 15 0 0 1 174 110 H460 V140 H392 Z"
+    fill="#f4f7f8"
+  />
+</svg>

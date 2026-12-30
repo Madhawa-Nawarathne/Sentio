@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { Brain } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
+import SentioLogo from '../components/SentioLogo';
 import './Auth.css';
 
 const Signup = () => {
@@ -82,14 +82,17 @@ const Signup = () => {
   return (
     <div className="auth-page">
       <div className="auth-header-bar">
-        <h1>SENTIO</h1>
+        <div className="auth-header-brand">
+          <SentioLogo variant="mark" size={34} />
+          <h1>SENTIO</h1>
+        </div>
       </div>
 
       <div className="auth-container">
         <div className="auth-card">
           <div className="auth-inner-box">
             <div className="auth-logo-icon">
-              <Brain size={32} />
+              <SentioLogo size={56} />
             </div>
             <h2>{step === 'verify' ? 'Verify your email' : 'Sign up to SENTIO'}</h2>
 

@@ -1,7 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { NavLink, useNavigate, useLocation } from 'react-router-dom';
-import { Home, Search, User, Settings, LogOut, PlusCircle, Brain, UserCheck, X } from 'lucide-react';
+import { Home, Search, User, Settings, LogOut, PlusCircle, UserCheck, X } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
+import SentioLogo from './SentioLogo';
 import './Sidebar.css';
 
 const Sidebar = ({ onNewPostClick }) => {
@@ -63,7 +64,7 @@ const Sidebar = ({ onNewPostClick }) => {
         <div>
           <div className="logo-section">
             <div className="logo-icon">
-              <Brain size={24} />
+              <SentioLogo size={40} />
             </div>
             <h1>SENTIO</h1>
           </div>

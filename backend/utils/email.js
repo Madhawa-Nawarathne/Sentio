@@ -22,60 +22,85 @@ async function sendVerificationCode(toEmail, code) {
 
     html: `
       <div style="
-        font-family: Arial, sans-serif;
+        font-family: 'Segoe UI', Arial, sans-serif;
         max-width: 500px;
         margin: auto;
-        padding: 30px;
-        border: 1px solid #ddd;
-        border-radius: 10px;
+        background-color: #f3f9f9;
+        border: 1px solid #d9e8e8;
+        border-radius: 14px;
+        overflow: hidden;
       ">
-
-        <h2 style="text-align: center;">
-          Sentio Email Verification
-        </h2>
-
-        <p>
-          Thank you for registering with Sentio.
-        </p>
-
-        <p>
-          Your 6-digit verification code is:
-        </p>
-
         <div style="
+          background-color: #080f12;
+          padding: 24px 30px;
           text-align: center;
-          margin: 25px 0;
+          border-bottom: 3px solid #5bc3c0;
         ">
-
-          <span style="
-            font-size: 32px;
-            font-weight: bold;
-            letter-spacing: 8px;
+          <div style="
+            display: inline-block;
+            font-size: 24px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            color: #f4f7f8;
           ">
-            ${code}
-          </span>
-
+            <span style="color: #5bc3c0;">S</span>ENTIO
+          </div>
         </div>
 
-        <p>
-          This code will expire in 10 minutes.
-        </p>
+        <div style="
+          background-color: #ffffff;
+          padding: 30px;
+          color: #0f1f22;
+        ">
+          <h2 style="
+            margin-top: 0;
+            text-align: center;
+            color: #080f12;
+            font-size: 20px;
+          ">
+            Verify Your Email
+          </h2>
 
-        <p style="color: #777;">
-          If you did not create a Sentio account,
-          you can safely ignore this email.
-        </p>
+          <p style="font-size: 14px; line-height: 1.6; color: #506669;">
+            Thank you for registering with Sentio. Enter the 6-digit verification code below to activate your account:
+          </p>
 
-        <hr>
+          <div style="
+            text-align: center;
+            margin: 24px 0;
+            padding: 16px;
+            background-color: #080f12;
+            border-radius: 10px;
+          ">
+            <span style="
+              font-size: 32px;
+              font-weight: bold;
+              letter-spacing: 8px;
+              color: #5bc3c0;
+            ">
+              ${code}
+            </span>
+          </div>
 
-        <p style="
+          <p style="font-size: 13px; color: #506669; margin-bottom: 6px;">
+            This code will expire in <strong>10 minutes</strong>.
+          </p>
+
+          <p style="font-size: 13px; color: #889fa1; margin-top: 12px;">
+            If you did not create a Sentio account, you can safely ignore this email.
+          </p>
+        </div>
+
+        <div style="
+          padding: 14px 30px;
           text-align: center;
-          color: #999;
+          color: #506669;
           font-size: 12px;
+          background-color: #f3f9f9;
+          border-top: 1px solid #d9e8e8;
         ">
           Sentio AI Wellness Platform
-        </p>
-
+        </div>
       </div>
     `
   };

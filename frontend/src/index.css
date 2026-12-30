@@ -1,22 +1,25 @@
 :root {
-  --primary-color: #319795; /* Turquoise/teal */
-  --primary-hover: #2c7a7b;
-  --primary-light: #e6fffa;
-  --bg-color: #f3f9f8;
+  --brand-dark: #080f12; /* Deep obsidian from logo */
+  --brand-teal: #5bc3c0; /* Exact signature teal from logo */
+  --brand-teal-soft: #bfeae8; /* Soft logo teal tint */
+  --primary-color: #299e9b; /* Accessible teal harmonized with logo */
+  --primary-hover: #1e7f7c;
+  --primary-light: #e7f8f7;
+  --bg-color: #f3f9f9;
   --card-bg: #ffffff;
-  --card-border: #e2e8f0;
-  --text-main: #2d3748;
-  --text-muted: #718096;
-  --text-light: #a0aec0;
+  --card-border: #d9e8e8;
+  --text-main: #0f1f22;
+  --text-muted: #506669;
+  --text-light: #889fa1;
   --accent-stressed: #e53e3e;
   --accent-neutral: #dd6b20;
   --accent-positive: #38a169;
   
   --font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
   --font-display: 'Outfit', var(--font-family);
-  --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px 0 rgba(0, 0, 0, 0.03);
-  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
-  --shadow-lg: 0 10px 15px -3px rgba(49, 151, 149, 0.05), 0 4px 6px -2px rgba(49, 151, 149, 0.02);
+  --shadow-sm: 0 1px 3px 0 rgba(8, 15, 18, 0.06), 0 1px 2px 0 rgba(8, 15, 18, 0.04);
+  --shadow-md: 0 4px 6px -1px rgba(8, 15, 18, 0.07), 0 2px 4px -1px rgba(8, 15, 18, 0.04);
+  --shadow-lg: 0 10px 15px -3px rgba(41, 158, 155, 0.09), 0 4px 6px -2px rgba(8, 15, 18, 0.04);
   --radius-sm: 8px;
   --radius-md: 12px;
   --radius-lg: 16px;

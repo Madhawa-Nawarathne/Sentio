@@ -8,18 +8,27 @@
 
 .auth-header-bar {
   width: 100%;
-  background-color: #4dbbbb; /* Brand turquoise header */
-  padding: 16px;
-  text-align: center;
-  box-shadow: var(--shadow-sm);
+  background-color: var(--brand-dark);
+  border-bottom: 3px solid var(--brand-teal);
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-md);
+}
+
+.auth-header-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
 }
 
 .auth-header-bar h1 {
   font-family: var(--font-display);
-  font-size: 28px;
+  font-size: 26px;
   font-weight: 700;
-  color: #ffffff;
-  letter-spacing: 1px;
+  color: #f4f7f8;
+  letter-spacing: 2px;
 }
 
 .auth-container {
@@ -33,11 +42,11 @@
 .auth-card {
   width: 100%;
   max-width: 420px;
-  background: #e2f6f4; /* Light teal box container matching Figma screen */
+  background: var(--primary-light);
   border-radius: var(--radius-lg);
   padding: 32px;
   box-shadow: var(--shadow-lg);
-  border: 1px solid rgba(49, 151, 149, 0.15);
+  border: 1px solid var(--brand-teal-soft);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -57,17 +66,18 @@
 .auth-card h2 {
   font-family: var(--font-display);
   font-size: 20px;
-  color: var(--primary-color);
+  color: var(--brand-dark);
   margin-bottom: 24px;
   font-weight: 600;
   text-align: center;
 }
 
 .auth-logo-icon {
-  color: #4dbbbb;
-  margin-bottom: 12px;
+  margin-bottom: 14px;
   display: flex;
   justify-content: center;
+  border-radius: 14px;
+  box-shadow: var(--shadow-md);
 }
 
 .auth-form {
@@ -87,9 +97,9 @@
 .auth-input {
   width: 100%;
   padding: 12px 16px;
-  border: 1px solid #b2f5ea;
+  border: 1px solid var(--card-border);
   border-radius: var(--radius-sm);
-  background-color: #f7fafc;
+  background-color: #f8fcfc;
   color: var(--text-main);
   font-size: 14px;
   transition: var(--transition-smooth);
@@ -100,13 +110,13 @@
 }
 
 .auth-input:focus {
-  border-color: var(--primary-color);
+  border-color: var(--brand-teal);
   background-color: #ffffff;
-  box-shadow: 0 0 0 3px rgba(49, 151, 149, 0.15);
+  box-shadow: 0 0 0 3px rgba(91, 195, 192, 0.22);
 }
 
 .auth-btn {
-  background-color: #4dbbbb;
+  background-color: var(--primary-color);
   color: #ffffff;
   padding: 12px;
   border-radius: 20px; /* pill shape */

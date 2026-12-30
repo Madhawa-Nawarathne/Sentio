@@ -17,7 +17,7 @@
   width: 72px;
   height: 72px;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--primary-light) 0%, #b2f5ea 100%);
+  background: linear-gradient(135deg, var(--primary-light) 0%, var(--brand-teal-soft) 100%);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -187,9 +187,9 @@
 .fr-following-btn {
   padding: 7px 16px;
   border-radius: 8px;
-  background: #e6fffa;
-  color: #234e52;
-  border: 1px solid #b2f5ea;
+  background: var(--primary-light);
+  color: var(--brand-dark);
+  border: 1px solid var(--brand-teal-soft);
   font-size: 13px;
   font-weight: 600;
   display: flex;

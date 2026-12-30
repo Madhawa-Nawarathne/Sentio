@@ -31,7 +31,7 @@
 }
 
 .help-hero {
-  background: linear-gradient(135deg, var(--primary-color) 0%, #2c7a7b 100%);
+  background: linear-gradient(135deg, var(--brand-dark) 0%, var(--primary-hover) 100%);
   color: #ffffff;
   padding: 32px 24px;
   border-radius: var(--radius-lg);

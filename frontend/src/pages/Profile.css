@@ -8,7 +8,7 @@
 
 .profile-banner {
   height: 160px;
-  background: linear-gradient(135deg, #b2f5ea 0%, #4dbbbb 100%);
+  background: linear-gradient(135deg, var(--brand-dark) 0%, var(--brand-teal) 100%);
   width: 100%;
 }
 
@@ -32,7 +32,7 @@
   height: 110px;
   border-radius: 50%;
   border: 4px solid var(--card-bg);
-  background: linear-gradient(135deg, var(--primary-color) 0%, #2c7a7b 100%);
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--brand-dark) 100%);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -357,7 +357,7 @@
 .avatar-upload-placeholder {
   width: 100%;
   height: 100%;
-  background: linear-gradient(135deg, var(--primary-light) 0%, #b2f5ea 100%);
+  background: linear-gradient(135deg, var(--primary-light) 0%, var(--brand-teal-soft) 100%);
   display: flex;
   align-items: center;
   justify-content: center;

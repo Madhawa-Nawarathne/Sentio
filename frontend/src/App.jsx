@@ -9,12 +9,35 @@ import Profile from './pages/Profile';
 import Settings from './pages/Settings';
 import FollowRequests from './pages/FollowRequests';
 import HelpCenter from './pages/HelpCenter';
+import SentioLogo from './components/SentioLogo';
+
+const LoadingScreen = () => (
+  <div
+    style={{
+      display: 'flex',
+      flexDirection: 'column',
+      gap: '14px',
+      minHeight: '100vh',
+      alignItems: 'center',
+      justifyContent: 'center',
+      backgroundColor: 'var(--bg-color)',
+      color: 'var(--text-muted)',
+      fontFamily: 'var(--font-display)',
+      fontWeight: 600,
+      fontSize: '14px',
+      letterSpacing: '0.5px'
+    }}
+  >
+    <SentioLogo size={52} />
+    <span>Loading SENTIO...</span>
+  </div>
+);
 
 const ProtectedRoute = ({ children }) => {
   const { isAuthenticated, loading } = useAuth();
 
   if (loading) {
-    return <div style={{ display: 'flex', minHeight: '100vh', alignItems: 'center', justifyContent: 'center', backgroundColor: '#f3f9f8', color: 'var(--text-light)' }}>Loading SENTIO...</div>;
+    return <LoadingScreen />;
   }
 
   if (!isAuthenticated) {
@@ -28,7 +51,7 @@ const PublicOnlyRoute = ({ children }) => {
   const { isAuthenticated, loading } = useAuth();
 
   if (loading) {
-    return <div style={{ display: 'flex', minHeight: '100vh', alignItems: 'center', justifyContent: 'center', backgroundColor: '#f3f9f8', color: 'var(--text-light)' }}>Loading SENTIO...</div>;
+    return <LoadingScreen />;
   }
 
   if (isAuthenticated) {
